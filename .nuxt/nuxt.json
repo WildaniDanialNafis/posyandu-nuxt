@@ -1,0 +1,9 @@
+{
+  "_hash": "cVpEMY1q0pWvXDD50PGF7S1mt4M17dwCYfvzvBhaVas",
+  "project": {
+    "rootDir": "/var/www/html/posyandu-vue"
+  },
+  "versions": {
+    "nuxt": "4.0.3"
+  }
+}
